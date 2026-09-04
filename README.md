@@ -19,7 +19,7 @@
 
 ```ts
 const harshit = {
-  role: "Software Engineering Intern @ TodayPay",
+  role: "Software Engineer @ TodayPay",
   education: "B.Tech CSE @ GCET",
   focus: ["Backend Systems", "System Design", "Scalable Architectures"],
   currentlyBuilding: "InterviewExcel (mock interview marketplace)",
