@@ -20,7 +20,6 @@
 ```ts
 const harshit = {
   role: "Software Engineer @ TodayPay",
-  education: "B.Tech CSE @ GCET",
   focus: ["Backend Systems", "System Design", "Scalable Architectures"],
   currentlyBuilding: "InterviewExcel (mock interview marketplace)",
   learning: ["gRPC", "Distributed Systems", "WebRTC"],
